@@ -1,0 +1,8 @@
+jieun umur = 20;
+
+upami (umur langkung 15) {
+    umur = umur tambih 100;
+    caritakeun umur;
+} upamina {
+    caritakeun umur;
+}
